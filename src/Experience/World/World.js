@@ -1,6 +1,6 @@
 import Experience from '../Experience.js'
 import Floor from './Floor.js'
-import ChristmasTree from './ChristmasTree.js'
+import Fox from './Fox.js'
 import Environment from './Environment.js'
 
 export default class World
@@ -16,15 +16,15 @@ export default class World
         {
             // Setup
             this.floor = new Floor()
-            this.christmasTree = new ChristmasTree()
+            this.fox = new Fox()
             this.environment = new Environment()
         })
     }
 
     update()
     {
-        if(this.christmasTree)
-            this.christmasTree.update()
+        if(this.fox)
+            this.fox.update()
     }
 }
 
